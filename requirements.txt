@@ -1,0 +1,34 @@
+# CS230 MAUDE Temporal Narrative Fusion
+# Original research Python version: 3.10.13
+#
+# Recorded experimental package versions
+# Source: docs/research_environment.json
+
+numpy==2.2.6
+pandas==2.3.2
+pyarrow==17.0.0
+scikit-learn==1.7.2
+torch==2.8.0
+transformers==5.20.2
+matplotlib==3.10.6
+
+# Supporting dependencies
+# Versions recorded during repository preparation
+
+Pillow==11.3.0
+joblib==1.6.0
+scipy==1.15.3
+threadpoolctl==3.8.0
+tqdm==4.70.1
+pypdf==7.1.1
+
+# Jupyter execution support
+# Not part of the frozen experimental environment
+ipykernel
+jupyterlab
+
+# Optional PDF inspection backends:
+# PyMuPDF and PyPDF2 are not required when pypdf is installed.
+
+# This is a direct-dependency specification, not a lockfile.
+# Clean-environment installation has not been verified.

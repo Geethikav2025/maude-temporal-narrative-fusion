@@ -1,0 +1,108 @@
+# ============================================================
+# MAUDE Temporal Narrative Fusion
+# Protect local data, models and environment files
+# ============================================================
+
+# Raw and processed datasets
+raw/
+processed/
+data/
+datasets/
+downloads/
+*.parquet
+*.feather
+*.arrow
+*.h5
+*.hdf5
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.tar.gz
+*.gz
+
+# Narrative embeddings and numerical arrays
+embeddings/
+*.npy
+*.npz
+*.safetensors
+
+# Model checkpoints and serialized objects
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.bin
+
+# Experiment tracking and generated outputs
+runs/
+wandb/
+mlruns/
+logs/
+outputs/
+artifacts/
+cache/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.lof
+*.lot
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local backups
+*_backup/
+*.bak
+*.tmp
+
+# Aggregate CSV results, publication figures,
+# research notebooks and report PDFs remain eligible
+# for explicit, reviewed staging.

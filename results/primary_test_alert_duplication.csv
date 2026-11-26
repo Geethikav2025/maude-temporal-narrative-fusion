@@ -1,0 +1,7 @@
+K,positive_windows,unique_pairs,unique_positive_pairs,repeated_pair_windows
+10,10,8,8,2
+25,19,19,14,6
+50,30,31,21,19
+100,47,40,25,60
+200,70,57,30,143
+500,124,84,46,416

@@ -1,0 +1,14 @@
+{
+  "python": "3.10.13 (main, Jun 15 2025, 16:56:15) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "platform": "macOS-15.7.4-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.2",
+    "pyarrow": "17.0.0",
+    "scikit-learn": "1.7.2",
+    "torch": "2.8.0",
+    "transformers": "5.20.2",
+    "matplotlib": "3.10.6"
+  },
+  "note": "Environment at experiment consolidation; not necessarily the original training environment."
+}

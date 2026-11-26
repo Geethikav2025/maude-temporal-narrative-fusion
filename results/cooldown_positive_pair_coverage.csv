@@ -1,0 +1,3 @@
+policy,unique_reviewed_pairs,unique_pairs_with_positive_selected_window,positive_pair_coverage
+Monthly Top-5,57,31,0.34065934065934067
+Top-5 + 3-month cooldown,78,33,0.3626373626373626

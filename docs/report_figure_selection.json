@@ -1,0 +1,54 @@
+{
+  "status": "PROPOSED_PENDING_LATEX_LAYOUT",
+  "main_report": [
+    {
+      "figure_number": 1,
+      "filename": "research_architecture_pipeline.pdf",
+      "required": true
+    },
+    {
+      "figure_number": 2,
+      "filename": "narrative_fusion_modality_ablation.pdf",
+      "required": true
+    },
+    {
+      "figure_number": 3,
+      "filename": "operational_baseline_comparison.pdf",
+      "required": true
+    },
+    {
+      "figure_number": 4,
+      "filename": "statistical_transformer_complementarity.pdf",
+      "required": false
+    }
+  ],
+  "appendix": [
+    {
+      "figure_number": "A1",
+      "filename": "precision_recall_roc_comparison.pdf"
+    },
+    {
+      "figure_number": "A2",
+      "filename": "global_ranking_comparison.pdf"
+    },
+    {
+      "figure_number": "A3",
+      "filename": "cooldown_policy_tradeoff.pdf"
+    },
+    {
+      "figure_number": "A4",
+      "filename": "precision_at_k_and_lift.pdf"
+    },
+    {
+      "figure_number": "A5",
+      "filename": "yearly_temporal_robustness.pdf"
+    }
+  ],
+  "notes": [
+    "Use vector PDF figures in LaTeX.",
+    "Final placement depends on actual template.",
+    "Complementarity union is not budget-matched.",
+    "Missing test results must remain explicit.",
+    "Final typeset readability audit is pending."
+  ]
+}

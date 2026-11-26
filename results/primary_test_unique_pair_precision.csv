@@ -1,0 +1,6 @@
+K,positive_selected_windows,precision_at_k
+5,5,1.0
+10,9,0.9
+25,18,0.72
+50,24,0.48
+100,30,0.3

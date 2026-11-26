@@ -1,0 +1,84 @@
+{
+  "project": "CS230 Narrative Fusion Feasibility",
+  "protocol_version": "1.0",
+  "created_utc": "2026-11-23T22:27:14.854390+00:00",
+  "prediction_task": {
+    "history_months": 12,
+    "prediction_horizon_months": 2,
+    "target": "label_pre_spike",
+    "primary_metric": "average_precision",
+    "secondary_metric": "roc_auc"
+  },
+  "split_policy": {
+    "train_end_exclusive": "2021-11-01",
+    "validation_start": "2022-01-01",
+    "validation_end_exclusive": "2022-11-01",
+    "test_start": "2023-01-01",
+    "test_end_inclusive": "2025-10-01",
+    "embargo_months": 2
+  },
+  "validation_results": {
+    "numerical_only": {
+      "pr_auc": 0.3989,
+      "roc_auc": 0.6814
+    },
+    "numerical_plus_availability": {
+      "pr_auc": 0.40532487244646387,
+      "roc_auc": 0.690702296819788
+    },
+    "residual_fusion": {
+      "pr_auc": 0.3899972545975493,
+      "roc_auc": 0.6647434481743227
+    },
+    "shuffled_residual_fusion": {
+      "pr_auc": 0.3953339073039693,
+      "roc_auc": 0.6828928641539066
+    }
+  },
+  "primary_model": "numerical_plus_availability",
+  "model_selection_rule": "Highest validation average precision among evaluated candidate models",
+  "limitations": [
+    "Narrative creation/update timestamps unavailable",
+    "Point-in-time narrative availability unverified",
+    "Repeated standardized narrative text",
+    "Single-run model comparisons",
+    "Shuffled control uses window-position permutation",
+    "Availability mask duplicates information in n_reports",
+    "Retrospective evaluation only"
+  ],
+  "test_evaluation_status": "COMPLETED_WITH_MISSING_BASELINES",
+  "primary_test_results": {
+    "pr_auc": 0.27066964283447864,
+    "roc_auc": 0.6277920208779902,
+    "prevalence": 0.1412037037037037,
+    "n_windows": 3024,
+    "n_positive": 427
+  },
+  "fusion_test_results": [
+    {
+      "model": "original_gated_fusion",
+      "best_epoch": 13,
+      "test_pr_auc": 0.20658810256049323,
+      "test_roc_auc": 0.5784876983801341
+    },
+    {
+      "model": "residual_gated_fusion",
+      "best_epoch": 16,
+      "test_pr_auc": 0.26013202782145434,
+      "test_roc_auc": 0.6172317364929268
+    }
+  ],
+  "narrative_only_test_results": {
+    "pr_auc": 0.17507105505167947,
+    "roc_auc": 0.5616136074862095,
+    "best_epoch": 21
+  },
+  "final_results_path": "results/final_model_results.csv",
+  "test_evaluation_notes": [
+    "Numerical-only Transformer checkpoint not recovered.",
+    "Numerical-only validation results retained from earlier experiment.",
+    "Shuffled residual fusion evaluated on validation only.",
+    "Primary model selection unchanged after test evaluation.",
+    "Test results are retrospective and not evidence of prospective performance."
+  ]
+}
